@@ -1,37 +1,20 @@
-# @Praneshsivasankaran
+# Hey, I'm Pranesh.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+Computer Science & AI/ML student at SRM IST, India.
 
-<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%">
+I build software, explore applied AI, and work on ideas
+that solve real-world problems.
 
-</td>
-<td width="50%" valign="top">
+### Interests
+- Artificial Intelligence & Machine Learning
+- Software Engineering
+- Native App Development
+- Open Source
 
-<h3>About Me</h3>
+### Tech Stack
+Python · TypeScript · Swift · Java · C# · Dart
 
-🎓 Computer Science & AI/ML @ SRM IST
+---
 
-💻 Software Development & Applied AI
-
-🔬 Research & Open Source
-
-📍 India
-
-<h3>Tech Stack</h3>
-
-<img src="https://skillicons.dev/icons?i=python,java,ts,swift,cs,dart&perline=6" />
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,flutter,pytorch,aws,azure&perline=6" />
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,gcp,vscode&perline=6" />
-
-<h3>Connect</h3>
-
-<a href="https://pranesh.me">🌐 Website</a> ·
-<a href="https://linkedin.com/in/praneshsivasankaran/">LinkedIn</a>
-
-</td>
-</tr>
-</table>
+[Website](https://pranesh.me) ·
+[LinkedIn](https://www.linkedin.com/in/praneshsivasankaran/)
