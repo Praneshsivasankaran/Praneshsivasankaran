@@ -8,8 +8,8 @@
         "height": 90
       },
       "config": {
-        "accentColor": "github-auto",
-        "backgroundColor": "github-auto"
+        "accentColor": "#ffffff",
+        "backgroundColor": "#060606"
       },
       "locked": false,
       "zIndex": 1,
@@ -41,12 +41,12 @@
           "██    ██  ████████  ████████  ████████   ▀████▀            ██     ██    ██  ████████  ██    ██  ████████"
         ],
         "customText": "Hello_There",
-        "accentColor": "github-auto",
+        "accentColor": "#ffffff",
         "charSpacing": 2,
         "animationType": "fade-in",
         "customCharset": "",
         "animationPreviewKey": 1,
-        "backgroundColor": "github-auto"
+        "backgroundColor": "#0d1117"
       },
       "locked": false,
       "zIndex": 2,
@@ -198,7 +198,7 @@
           ":-'.---':::::''-..```.-''::::::::::::::::_:::_:_:_::___:_____,_________,_,,_,,______________,___,_,__,,,,,,^,^^^^,^_'-'''::_:___,_____::'::::__:__________:''-'''-'---------.-.....-.....```````.``....-.-'-''':':':':::::::_:____,,,,^^=+c/zsTTTTTTLLLss?"
         ],
         "textColor": "#060606",
-        "accentColor": "github-auto",
+        "accentColor": "#ffffff",
         "asciiColors": [
           [
             "#844d1f",
@@ -31706,7 +31706,7 @@
         "animationDuration": 3000,
         "animationPreviewKey": 1,
         "animationEasing": "ease-out",
-        "backgroundColor": "github-auto"
+        "backgroundColor": "#060606"
       },
       "locked": false,
       "zIndex": 3,
@@ -31732,7 +31732,7 @@
         "showJoined": true,
         "showStatus": true,
         "valueColor": "#f8f8f2",
-        "accentColor": "github-auto",
+        "accentColor": "#ffffff",
         "headerColor": "#bd93f9",
         "dividerColor": "#44475a",
         "showPronouns": true,
@@ -31746,7 +31746,7 @@
         "showAchievements": true,
         "animationDuration": 1500,
         "animationPreviewKey": 1,
-        "backgroundColor": "github-auto"
+        "backgroundColor": "#060606"
       },
       "locked": false,
       "zIndex": 4,
@@ -31766,14 +31766,14 @@
       },
       "config": {
         "hideBorder": true,
-        "accentColor": "github-auto",
+        "accentColor": "#ffffff",
         "borderColor": "#382a47",
         "hideMetrics": [
           "impact"
         ],
         "secondaryColor": "#ff79c6",
         "showTotalScore": false,
-        "backgroundColor": "github-auto",
+        "backgroundColor": "#060606",
         "hideDecorations": true,
         "lockAspectRatio": true,
         "transparentBackground": true
@@ -31795,10 +31795,10 @@
         "height": 296
       },
       "config": {
-        "accentColor": "github-auto",
+        "accentColor": "#ffffff",
         "borderColor": "#382a47",
         "secondaryColor": "#ff79c6",
-        "backgroundColor": "github-auto",
+        "backgroundColor": "#060606",
         "lockAspectRatio": true,
         "transparentBackground": true
       },
@@ -31820,18 +31820,18 @@
       },
       "config": {
         "textColor": "#ff00ff",
-        "accentColor": "github-auto",
+        "accentColor": "#ffffff",
         "animationType": "none",
         "animationDuration": 600,
         "animationPreviewKey": 7,
-        "backgroundColor": "github-auto"
+        "backgroundColor": "#060606"
       },
       "locked": false,
       "zIndex": 9,
       "visible": true,
       "position": {
         "x": 0,
-        "y": 749
+        "y": 752
       },
       "widgetId": "contribution-snake",
       "instanceId": "widget_1788791918924"
@@ -31852,7 +31852,7 @@
   "templateId": "blank",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797348927778_f2q25",
-    "updatedAt": "2026-12-15T15:35:31.972Z"
+    "revision": "rev_1797349029021_q2mjq",
+    "updatedAt": "2026-12-15T15:37:13.127Z"
   }
 }
