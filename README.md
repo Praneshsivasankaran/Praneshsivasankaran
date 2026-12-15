@@ -1,103 +1,37 @@
-# Hi, I'm Pranesh S.
+# @Praneshsivasankaran
 
-**Software Developer · AI/ML Engineer · Computer Science Student**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I build software at the intersection of artificial intelligence,
-software engineering and human-computer interaction.
+<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%">
 
-I'm currently pursuing a B.Tech in Computer Science and Engineering
-with a specialization in Artificial Intelligence and Machine Learning
-at SRM Institute of Science and Technology, India.
+</td>
+<td width="50%" valign="top">
 
-[Portfolio](https://pranesh.me) · [LinkedIn](https://www.linkedin.com/in/praneshsivasankaran/) · [GitHub](https://github.com/Praneshsivasankaran)
+<h3>About Me</h3>
 
----
+🎓 Computer Science & AI/ML @ SRM IST
 
-### About Me
+💻 Software Development & Applied AI
 
-- Building AI-powered systems and intelligent applications.
-- Interested in applied AI research, NLP and machine learning.
-- Developing native mobile and desktop applications.
-- Exploring open-source software and developer tooling.
-- Focused on building reliable, practical and well-designed products.
+🔬 Research & Open Source
 
-### Experience
+📍 India
 
-**Bharat Electronics Limited (BEL)**  
-AI/ML Internship
+<h3>Tech Stack</h3>
 
-Developed a locally hosted Retrieval-Augmented Generation (RAG)
-system for Indian Supreme Court judgments, incorporating hybrid
-retrieval, reranking, local language models and source-grounded
-legal question answering.
+<img src="https://skillicons.dev/icons?i=python,java,ts,swift,cs,dart&perline=6" />
 
----
+<img src="https://skillicons.dev/icons?i=react,fastapi,flutter,pytorch,aws,azure&perline=6" />
 
-### Technical Stack
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,gcp,vscode&perline=6" />
 
-**Languages**
+<h3>Connect</h3>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+<a href="https://pranesh.me">🌐 Website</a> ·
+<a href="https://linkedin.com/in/praneshsivasankaran/">LinkedIn</a>
 
-**Artificial Intelligence & Machine Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Ollama](https://img.shields.io/badge/Ollama-333333?style=flat-square&logo=ollama&logoColor=white)
-
-**Application Development**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white)
-
-**Cloud & Development Tools**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-### Selected Projects
-
-| Project | Description |
-| --- | --- |
-| Legal RAG System | Source-grounded legal question answering using Indian Supreme Court judgments and local language models. |
-| IndicBridge | Research-oriented work in Indic language speech and translation technologies. |
-
-### Research Interests
-
-- Natural Language Processing
-- Large Language Models and Retrieval-Augmented Generation
-- Multilingual Speech and Language Technologies
-- Applied Machine Learning
-- Human-Computer Interaction
-
-### Certifications
-
-- AWS Certified AI Practitioner
-- Microsoft Certified: Azure Fundamentals
-- GitHub Foundations
-- NPTEL — Introduction to Machine Learning
-- NPTEL — Programming in Java
-
----
-
-### Connect With Me
-
-[Website](https://pranesh.me) ·
-[LinkedIn](https://www.linkedin.com/in/praneshsivasankaran/)
-
----
-
-<sub>Always learning. Always building.</sub>
+</td>
+</tr>
+</table>
