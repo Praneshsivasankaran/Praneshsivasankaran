@@ -8,7 +8,7 @@
         "height": 90
       },
       "config": {
-        "accentColor": "#bd93f9",
+        "accentColor": "github-auto",
         "backgroundColor": "github-auto"
       },
       "locked": false,
@@ -41,7 +41,7 @@
           "██    ██  ████████  ████████  ████████   ▀████▀            ██     ██    ██  ████████  ██    ██  ████████"
         ],
         "customText": "Hello_There",
-        "accentColor": "#ffffff",
+        "accentColor": "github-auto",
         "charSpacing": 2,
         "animationType": "fade-in",
         "customCharset": "",
@@ -198,7 +198,7 @@
           ":-'.---':::::''-..```.-''::::::::::::::::_:::_:_:_::___:_____,_________,_,,_,,______________,___,_,__,,,,,,^,^^^^,^_'-'''::_:___,_____::'::::__:__________:''-'''-'---------.-.....-.....```````.``....-.-'-''':':':':::::::_:____,,,,^^=+c/zsTTTTTTLLLss?"
         ],
         "textColor": "#060606",
-        "accentColor": "#ffffff",
+        "accentColor": "github-auto",
         "asciiColors": [
           [
             "#844d1f",
@@ -31732,7 +31732,7 @@
         "showJoined": true,
         "showStatus": true,
         "valueColor": "#f8f8f2",
-        "accentColor": "#ff00ff",
+        "accentColor": "github-auto",
         "headerColor": "#bd93f9",
         "dividerColor": "#44475a",
         "showPronouns": true,
@@ -31766,7 +31766,7 @@
       },
       "config": {
         "hideBorder": true,
-        "accentColor": "#bd93f9",
+        "accentColor": "github-auto",
         "borderColor": "#382a47",
         "hideMetrics": [
           "impact"
@@ -31795,7 +31795,7 @@
         "height": 296
       },
       "config": {
-        "accentColor": "#bd93f9",
+        "accentColor": "github-auto",
         "borderColor": "#382a47",
         "secondaryColor": "#ff79c6",
         "backgroundColor": "github-auto",
@@ -31820,7 +31820,7 @@
       },
       "config": {
         "textColor": "#ff00ff",
-        "accentColor": "#ff00ff",
+        "accentColor": "github-auto",
         "animationType": "none",
         "animationDuration": 600,
         "animationPreviewKey": 7,
@@ -31852,7 +31852,7 @@
   "templateId": "blank",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797348839102_75udz",
-    "updatedAt": "2026-12-15T15:34:04.756Z"
+    "revision": "rev_1797348927778_f2q25",
+    "updatedAt": "2026-12-15T15:35:31.972Z"
   }
 }
