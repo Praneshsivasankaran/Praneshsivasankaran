@@ -8,7 +8,8 @@
         "height": 90
       },
       "config": {
-        "accentColor": "#bd93f9"
+        "accentColor": "#bd93f9",
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "zIndex": 1,
@@ -44,7 +45,8 @@
         "charSpacing": 2,
         "animationType": "fade-in",
         "customCharset": "",
-        "animationPreviewKey": 1
+        "animationPreviewKey": 1,
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "zIndex": 2,
@@ -31703,7 +31705,8 @@
         "lockAspectRatio": true,
         "animationDuration": 3000,
         "animationPreviewKey": 1,
-        "animationEasing": "ease-out"
+        "animationEasing": "ease-out",
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "zIndex": 3,
@@ -31742,7 +31745,8 @@
         "lockAspectRatio": true,
         "showAchievements": true,
         "animationDuration": 1500,
-        "animationPreviewKey": 1
+        "animationPreviewKey": 1,
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "zIndex": 4,
@@ -31769,7 +31773,7 @@
         ],
         "secondaryColor": "#ff79c6",
         "showTotalScore": false,
-        "backgroundColor": "transparent",
+        "backgroundColor": "github-auto",
         "hideDecorations": true,
         "lockAspectRatio": true,
         "transparentBackground": true
@@ -31794,7 +31798,7 @@
         "accentColor": "#bd93f9",
         "borderColor": "#382a47",
         "secondaryColor": "#ff79c6",
-        "backgroundColor": "transparent",
+        "backgroundColor": "github-auto",
         "lockAspectRatio": true,
         "transparentBackground": true
       },
@@ -31819,7 +31823,8 @@
         "accentColor": "#ff00ff",
         "animationType": "none",
         "animationDuration": 600,
-        "animationPreviewKey": 7
+        "animationPreviewKey": 7,
+        "backgroundColor": "github-auto"
       },
       "locked": false,
       "zIndex": 9,
@@ -31847,7 +31852,7 @@
   "templateId": "blank",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1790184042920_t5gul",
-    "updatedAt": "2026-09-23T17:20:46.707Z"
+    "revision": "rev_1797348839102_75udz",
+    "updatedAt": "2026-12-15T15:34:04.756Z"
   }
 }
