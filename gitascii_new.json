@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "widgets": [],
+  "githubId": 0,
+  "metadata": {
+    "createdAt": "2026-12-15T15:52:04.083Z",
+    "updatedAt": "2026-12-15T15:52:14.983Z",
+    "generatedBy": "manual",
+    "schemaVersion": 1,
+    "revision": "rev_1797349934983"
+  },
+  "username": "Praneshsivasankaran",
+  "templateId": "terminal",
+  "profileName": "new",
+  "profileSlug": "new",
+  "globalStyles": {
+    "padding": 16,
+    "textColor": "#ffffff",
+    "themeMode": "dark",
+    "fontFamily": "monospace",
+    "accentColor": "#c5ff4a",
+    "borderColor": "rgba(255,255,255,0.1)",
+    "borderRadius": 8,
+    "backgroundColor": "#0a0a0a"
+  }
+}
